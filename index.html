@@ -84,6 +84,7 @@
             <div class="hidden items-center gap-1 lg:flex">
                 <a href="#hero" class="nav-link px-4 py-3 text-sm font-bold hover:bg-white/10" data-i18n="navHome">Home</a>
                 <a href="#manifesto" class="nav-link px-4 py-3 text-sm font-bold hover:bg-white/10" data-i18n="navManifesto">Manifesto</a>
+                <a href="#why-currency-must-go" class="nav-link px-4 py-3 text-sm font-bold hover:bg-white/10" data-i18n="mustGoKicker">Why Currency Must Go</a>
                 <a href="#critiques" class="nav-link px-4 py-3 text-sm font-bold hover:bg-white/10" data-i18n="navCritiques">Critiques &amp; Answers</a>
                 <a href="#community" class="nav-link px-4 py-3 text-sm font-bold hover:bg-white/10" data-i18n="navCommunity">Join Community</a>
             </div>
@@ -103,6 +104,7 @@
         <div id="mobileMenu" class="hidden border-t border-white/10 bg-black px-4 pb-4 lg:hidden">
             <a href="#hero" class="block px-3 py-3 font-bold" data-i18n="navHome">Home</a>
             <a href="#manifesto" class="block px-3 py-3 font-bold" data-i18n="navManifesto">Manifesto</a>
+            <a href="#why-currency-must-go" class="block px-3 py-3 font-bold" data-i18n="mustGoKicker">Why Currency Must Go</a>
             <a href="#critiques" class="block px-3 py-3 font-bold" data-i18n="navCritiques">Critiques &amp; Answers</a>
             <a href="#community" class="block px-3 py-3 font-bold" data-i18n="navCommunity">Join Community</a>
         </div>
@@ -175,6 +177,22 @@
                             <p class="mt-2 text-slate-700" data-i18n="pillarFourText">Individuals, companies, and institutions cooperate to provision a shared service conglomerate.</p>
                         </article>
                     </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="why-currency-must-go" class="bg-slate-100 py-20 sm:py-28">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-end">
+                    <div class="max-w-4xl" data-aos="fade-up">
+                        <p class="mb-4 inline-flex bg-violet px-4 py-2 text-sm font-extrabold text-white" data-i18n="mustGoKicker">Why Currency Must Go</p>
+                        <h2 class="text-4xl font-black leading-tight text-ink sm:text-5xl" data-i18n="mustGoTitle">Global challenges that currency makes nearly impossible to solve.</h2>
+                        <p class="mt-5 text-lg leading-8 text-slate-700" data-i18n="mustGoSummary">Many urgent global challenges are nearly impossible to resolve in a currency-based economy. In Beyond Bills Global’s post-money, direct-provision socio-economic model, designed around meeting human needs, they become practical questions of coordination, engineering, and logistics.</p>
+                    </div>
+                    <a id="mustGoHtmlLink" href="assets/Why_Currency_Must_Go_English.html?lang=en" class="inline-flex items-center justify-center gap-2 bg-ink px-6 py-4 font-black text-white transition hover:bg-slate-700" data-aos="fade-up">
+                        <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
+                        <span data-i18n="openMustGo">Read Why Currency Must Go</span>
+                    </a>
                 </div>
             </div>
         </section>
@@ -357,6 +375,17 @@
             }
         };
 
+        const MUST_GO_I18N = {
+            en: { mustGoKicker: "Why Currency Must Go", mustGoTitle: "Global challenges that currency makes nearly impossible to solve.", mustGoSummary: "Many urgent global challenges are nearly impossible to resolve in a currency-based economy. In Beyond Bills Global’s post-money, direct-provision socio-economic model, designed around meeting human needs, they become practical questions of coordination, engineering, and logistics.", openMustGo: "Read Why Currency Must Go" },
+            fr: { mustGoKicker: "Pourquoi la monnaie doit disparaître", mustGoTitle: "Des défis mondiaux presque impossibles à résoudre avec la monnaie.", mustGoSummary: "De nombreux défis mondiaux urgents sont presque impossibles à résoudre dans une économie fondée sur la monnaie. Dans le modèle socio-économique post-monétaire de provision directe conçu par Beyond Bills Global pour répondre aux besoins humains, ils deviennent des questions concrètes de coordination, d’ingénierie et de logistique.", openMustGo: "Lire Pourquoi la monnaie doit disparaître" },
+            es: { mustGoKicker: "Por qué debe desaparecer la moneda", mustGoTitle: "Desafíos mundiales casi imposibles de resolver con dinero.", mustGoSummary: "Muchos desafíos mundiales urgentes son casi imposibles de resolver en una economía basada en la moneda. En el modelo socioeconómico posmonetario de provisión directa diseñado por Beyond Bills Global para atender las necesidades humanas, se convierten en cuestiones prácticas de coordinación, ingeniería y logística.", openMustGo: "Leer Por qué debe desaparecer la moneda" },
+            de: { mustGoKicker: "Warum die Währung verschwinden muss", mustGoTitle: "Globale Herausforderungen, die mit Geld kaum zu lösen sind.", mustGoSummary: "Viele dringende globale Herausforderungen sind in einer währungsbasierten Wirtschaft nahezu unlösbar. Im postmonetären Modell direkter Versorgung von Beyond Bills Global, das auf die Erfüllung menschlicher Bedürfnisse ausgerichtet ist, werden sie zu praktischen Fragen der Koordination, Technik und Logistik.", openMustGo: "Warum die Währung verschwinden muss lesen" },
+            it: { mustGoKicker: "Perché la moneta deve scomparire", mustGoTitle: "Sfide globali quasi impossibili da risolvere con la moneta.", mustGoSummary: "Molte urgenti sfide globali sono quasi impossibili da risolvere in un’economia basata sulla moneta. Nel modello socioeconomico post-monetario di fornitura diretta progettato da Beyond Bills Global per soddisfare i bisogni umani, diventano questioni pratiche di coordinamento, ingegneria e logistica.", openMustGo: "Leggi Perché la moneta deve scomparire" },
+            ru: { mustGoKicker: "Почему денежная система должна уйти", mustGoTitle: "Глобальные проблемы, которые почти невозможно решить с помощью денег.", mustGoSummary: "Многие насущные глобальные проблемы почти невозможно решить в экономике, основанной на валюте. В постденежной социально-экономической модели прямого обеспечения, разработанной Beyond Bills Global для удовлетворения человеческих потребностей, они становятся практическими задачами координации, инженерии и логистики.", openMustGo: "Читать: почему денежная система должна уйти" },
+            zh: { mustGoKicker: "货币为何必须退出", mustGoTitle: "在货币体系中几乎无法解决的全球挑战。", mustGoSummary: "许多紧迫的全球挑战在以货币为基础的经济中几乎无法解决。在 Beyond Bills Global 为满足人类需求而设计的后货币直接供给社会经济模式中，这些挑战将转化为具体的协调、工程与物流任务。", openMustGo: "阅读《货币为何必须退出》" },
+            ar: { mustGoKicker: "لماذا يجب أن تختفي العملة", mustGoTitle: "تحديات عالمية يكاد يستحيل حلها في ظل النظام النقدي.", mustGoSummary: "يكاد يكون حل كثير من التحديات العالمية الملحّة مستحيلاً في اقتصاد قائم على العملة. أما في النموذج الاجتماعي والاقتصادي لما بعد المال القائم على التوفير المباشر، الذي صممته Beyond Bills Global لتلبية احتياجات البشر، فتصبح هذه التحديات مسائل عملية في التنسيق والهندسة والخدمات اللوجستية.", openMustGo: "اقرأ: لماذا يجب أن تختفي العملة" }
+        };
+
         const countryLanguageSets = {
             fr: new Set(["FR", "CA", "CD", "MG", "CM", "CI", "NE", "BF", "ML", "SN", "TD", "GN", "RW", "BI", "BJ", "HT", "CH", "TG", "CF", "CG", "GA", "DJ", "GQ", "KM", "LU", "VU", "SC", "MC", "BE"]),
             es: new Set(["ES", "MX", "CO", "AR", "PE", "VE", "CL", "EC", "GT", "CU", "BO", "DO", "HN", "PY", "SV", "NI", "CR", "PA", "UY", "GQ"]),
@@ -412,6 +441,12 @@
             document.getElementById("manifestoHtmlLink").href = `assets/Beyond_Bills_Manifesto_${config.asset}.html?lang=${code}`;
             document.getElementById("manifestoPdfLink").href = `assets/Beyond_Bills_Manifesto_${config.asset}.pdf`;
             document.getElementById("critiquesHtmlLink").href = `assets/Critiques_and_Answers_${config.asset}.html?lang=${code}`;
+            document.getElementById("mustGoHtmlLink").href = `assets/Why_Currency_Must_Go_${config.asset}.html?lang=${code}`;
+            Object.entries(MUST_GO_I18N[code] || MUST_GO_I18N.en).forEach(([key, value]) => {
+                document.querySelectorAll(`[data-i18n="${key}"]`).forEach((node) => {
+                    node.textContent = value;
+                });
+            });
             document.querySelectorAll("[data-i18n]").forEach((node) => {
                 const key = node.getAttribute("data-i18n");
                 if (config[key]) node.textContent = config[key];
